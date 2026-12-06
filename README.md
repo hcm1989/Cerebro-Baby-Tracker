@@ -54,13 +54,9 @@ The original private development repository is available at:
 
 ## Project Photos
 
-> Screenshots and photos of the app will be added here.
+![Dashboard](images/dashboard.jpeg)
 
-<!-- 
-Example:
-![Home Screen](images/home.png)
-*Home screen with quick action buttons and daily summary.*
--->
+*App dashboard / home screen showing the main tracking interface.*
 
 ## Notes
 
